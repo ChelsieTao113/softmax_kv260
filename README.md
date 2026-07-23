@@ -74,6 +74,6 @@ void softmax(data_t x[N], data_t y[N]) {
 | Interface | AXI4 master (data) + AXI4-Lite (control) |
 
 - **Fixed-point precision**: Q6.10 provides six integer bits (sufficient for typical logit ranges) and ten fractional bits.
-- **exp approximation**: `hls::exp` synthesises to a piecewise-polynomial look-up that trades small accuracy loss for lower LUT/DSP usage.
+- **exp approximation**: `hls::exp` synthesizes to a piecewise-polynomial look-up that trades small accuracy loss for lower LUT/DSP usage.
 - **Throughput**: with `II=1` each pipeline loop processes one element per clock cycle, giving a throughput of ~300 million elements/s at 300 MHz.
 - **Resource usage**: the three sequential loops share BRAM buffers; partitioning `exp_vals` into banks of two avoids BRAM read-port conflicts in stage 3.
