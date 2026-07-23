@@ -1,5 +1,7 @@
 # Llama3-8B Attention：FPGA bf16 Softmax 加速器
 
+a project for FPT competition, track B
+
 这是面向 AMD Kria KV260、可在连接 FPGA 板卡前独立验证的 Softmax 子工程。它接收按行流入、已经完成 `1/sqrt(d_k)` 缩放的 bf16 QK score，输出 bf16 Softmax 概率，供 AV 矩阵乘使用。
 
 ## 目录
