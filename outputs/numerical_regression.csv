@@ -1,0 +1,7 @@
+metric,value
+rows_checked,1006
+values_checked,132857
+max_abs_error,0.009318282584
+mean_abs_error,6.609495381e-05
+max_row_sum_error,0.00260925293
+worst_row_length,53
